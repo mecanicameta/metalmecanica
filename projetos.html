@@ -1,0 +1,76 @@
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato - Mundo de Soluções</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="bg-gradient-to-br from-yellow-50 via-white to-orange-50 text-gray-800">
+
+  <!-- Navbar (mesma do index) -->
+  <header class="fixed top-0 w-full bg-white/90 shadow z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-2xl font-bold text-orange-600">Mundo de Soluções</h1>
+      <nav class="space-x-6 font-medium">
+        <a href="index.html#inicio" class="hover:text-orange-500">Início</a>
+        <a href="index.html#servicos" class="hover:text-orange-500">Especialidades</a>
+        <a href="index.html#necessidades" class="hover:text-orange-500">Necessidades</a>
+        <a href="index.html#sobre" class="hover:text-orange-500">Sobre Nós</a>
+        <a href="index.html#faq" class="hover:text-orange-500">FAQ</a>
+        <a href="contato.php" class="hover:text-orange-500">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contato / Formulário -->
+  <section class="pt-32 pb-20 max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-orange-600 text-center mb-12">Entre em Contato</h2>
+    <div class="grid md:grid-cols-2 gap-12">
+
+      <!-- Coluna de Contatos -->
+      <div class="space-y-6 text-gray-800">
+        <p class="flex items-center"><i class="fas fa-map-marker-alt w-6 text-orange-600"></i> Rua Exemplo, Cidade, Moçambique</p>
+        <p class="flex items-center"><i class="fas fa-phone w-6 text-orange-600"></i> +258 84 01 06 695</p>
+        <p class="flex items-center"><i class="fas fa-envelope w-6 text-orange-600"></i> contato@dominio.com</p>
+        <p class="flex items-center"><i class="fas fa-clock w-6 text-orange-600"></i> Seg-Sex: 08:00 - 18:00</p>
+        <p class="flex items-center"><i class="fab fa-whatsapp w-6 text-green-500"></i> <a href="https://wa.me/840106695" target="_blank" class="hover:underline">Chatear no WhatsApp</a></p>
+        <p class="flex items-center"><i class="fab fa-whatsapp w-6 text-green-500"></i> <a href="https://wa.me/876733320" target="_blank" class="hover:underline">Outro WhatsApp</a></p>
+      </div>
+
+      <!-- Formulário -->
+      <div class="bg-white rounded-xl p-8 shadow-lg">
+        <?php if($mensagemEnviada): ?>
+            <div class="bg-green-100 text-green-800 p-4 rounded mb-4">Mensagem enviada com sucesso!</div>
+        <?php elseif($erroEnvio): ?>
+            <div class="bg-red-100 text-red-800 p-4 rounded mb-4"><?= $erroEnvio ?></div>
+        <?php endif; ?>
+
+        <form action="" method="POST" class="space-y-4">
+          <input type="text" name="nome" placeholder="Nome" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400">
+          <input type="text" name="telefone" placeholder="Telefone" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400">
+          <input type="email" name="email" placeholder="Email" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400">
+          <select name="servico" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400">
+            <option value="">Serviço de Interesse</option>
+            <option value="Consultoria">Consultoria</option>
+            <option value="Desenvolvimento">Desenvolvimento</option>
+            <option value="Design">Design</option>
+          </select>
+          <textarea name="mensagem" placeholder="Mensagem" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400 h-32"></textarea>
+          <button type="submit" class="w-full bg-orange-600 text-white py-2 rounded hover:bg-orange-700 transition">Enviar Mensagem</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 text-center py-6">
+    <p>&copy; 2025 Mundo de Soluções. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

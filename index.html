@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metal-Mecânica</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="bg-gradient-to-br from-yellow-50 via-white to-orange-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full bg-white/90 shadow z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <!-- Logo -->
+      <h1 class="text-2xl font-bold text-orange-600">Metalo-mecânica</h1>
+
+      <!-- Botão hamburguer (mobile) -->
+      <button id="menu-btn" class="md:hidden text-2xl text-orange-600 focus:outline-none">
+        &#9776;
+      </button>
+
+      <!-- Links -->
+      <nav id="menu" class="hidden md:flex space-x-6 font-medium">
+        <a href="#inicio" class="hover:text-orange-500">Início</a>
+        <a href="#servicos" class="hover:text-orange-500">Especialidades</a>
+        <a href="#necessidades" class="hover:text-orange-500">Necessidades</a>
+        <a href="#sobre" class="hover:text-orange-500">Sobre Nós</a>
+        <a href="#faq" class="hover:text-orange-500">Perguntas</a>
+        <a href="#contato" class="hover:text-orange-500">Contato</a>
+      </nav>
+    </div>
+
+    <!-- Menu mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+      <nav class="flex flex-col space-y-4 p-4 font-medium">
+        <a href="#inicio" class="hover:text-orange-500">Início</a>
+        <a href="#servicos" class="hover:text-orange-500">Especialidades</a>
+        <a href="#necessidades" class="hover:text-orange-500">Necessidades</a>
+        <a href="#sobre" class="hover:text-orange-500">Sobre Nós</a>
+        <a href="#faq" class="hover:text-orange-500">Perguntas</a>
+        <a href="#contato" class="hover:text-orange-500">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <script>
+    // Menu mobile toggle
+    const btn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    btn.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+  </script>
+
+  <!-- Hero -->
+  <section id="inicio" class="pt-32 pb-20 text-center bg-gradient-to-r from-orange-100 via-yellow-50 to-white">
+    <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900">Metal Mecânica</h2>
+    <p class="mt-4 text-lg text-gray-600">Onde a tecnologia encontra a experiência para criar soluções duradouras</p>
+    <a href="#contato" class="mt-6 inline-block bg-orange-600 text-white px-6 py-3 rounded-full shadow hover:bg-orange-700 transition">Solicitar Orçamento</a>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-20 max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center text-orange-600 mb-12">Nossas Especialidades</h3>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- Usinagem -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition duration-300 text-center">
+        <i class="fas fa-cogs text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-bold text-xl mb-3">Serviços de Usinagem</h4>
+        <p class="text-gray-600 leading-relaxed">
+          • Torneamento (manual ou CNC)<br>
+          • Fresamento<br>
+          • Furação, rosqueamento e alargamento<br>
+          • Retífica de peças<br>
+          • Corte de metais
+        </p>
+        <span class="block mt-5 text-sm text-orange-500 font-medium">Prazo médio: 1–4 meses</span>
+      </div>
+
+      <!-- Caldeiraria e Soldagem -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition duration-300 text-center">
+        <i class="fas fa-wrench text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-bold text-xl mb-3">Caldeiraria e Soldagem</h4>
+        <p class="text-gray-600 leading-relaxed">
+          • Fabricação e montagem de estruturas metálicas<br>
+          • Soldagem MIG, TIG, Eletrodo Revestido e mais<br>
+          • Dobra e conformação de chapas<br>
+          • Corte plasma ou oxicorte<br>
+          • Montagem de tanques, tubulações e silos
+        </p>
+        <span class="block mt-5 text-sm text-orange-500 font-medium">Prazo médio: 1–2 semanas</span>
+      </div>
+
+      <!-- Manutenção Industrial -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition duration-300 text-center">
+        <i class="fas fa-industry text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-bold text-xl mb-3">Manutenção Industrial</h4>
+        <p class="text-gray-600 leading-relaxed">
+          • Recuperação de peças e componentes desgastados<br>
+          • Manutenção corretiva e preventiva em máquinas<br>
+          • Ajustes, reparos e alinhamentos de equipamentos
+        </p>
+        <span class="block mt-5 text-sm text-orange-500 font-medium">Prazo: Imediato</span>
+      </div>
+
+      <!-- Projetos e Fabricação -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition duration-300 text-center">
+        <i class="fas fa-drafting-compass text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-bold text-xl mb-3">Projetos e Fabricação</h4>
+        <p class="text-gray-600 leading-relaxed">
+          • Desenvolvimento de peças e protótipos sob medida<br>
+          • Fabricação de equipamentos industriais<br>
+          • Produção seriada de componentes mecânicos<br>
+          • Estruturas metálicas para construção civil e indústria
+        </p>
+      </div>
+
+      <!-- Tratamentos e Acabamentos -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition duration-300 text-center">
+        <i class="fas fa-spray-can text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-bold text-xl mb-3">Tratamentos e Acabamentos</h4>
+        <p class="text-gray-600 leading-relaxed">
+          • Pintura industrial<br>
+          • Jateamento de peças<br>
+          • Galvanização e tratamentos anticorrosivos<br>
+          • Polimento de superfícies metálicas
+        </p>
+      </div>
+
+      <!-- Engenharia e Apoio Técnico -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition duration-300 text-center">
+        <i class="fas fa-tools text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-bold text-xl mb-3">Engenharia e Apoio Técnico</h4>
+        <p class="text-gray-600 leading-relaxed">
+          • Desenho técnico e CAD/CAM<br>
+          • Consultoria em processos metalúrgicos<br>
+          • Projetos de melhoria de eficiência produtiva
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Necessidades -->
+  <section id="necessidades" class="py-20 bg-gradient-to-r from-orange-600 to-yellow-500 text-white text-center">
+    <h3 class="text-3xl font-bold mb-6">Para Todas as Suas Necessidades</h3>
+    <p class="max-w-3xl mx-auto mb-8">Oferecemos uma ampla gama de serviços especializados para atender todas as demandas do seu negócio e projetos pessoais.</p>
+    <a href="#contato" class="bg-white text-orange-600 px-6 py-3 rounded-full shadow hover:bg-gray-100">Ver Todos os Serviços</a>
+  </section>
+
+  <!-- Sobre Nós -->
+  <section id="sobre" class="py-16 max-w-6xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center text-orange-600 mb-12">Sobre Nós</h3>
+    <div class="grid md:grid-cols-2 gap-10">
+      <div>
+        <h4 class="font-semibold text-lg">Nossa História</h4>
+        <p class="mt-2 text-gray-600">
+          A nossa história na metalomecânica é marcada pela dedicação em transformar ideias em soluções reais. Atuamos com excelência em corte, dobra, soldagem e usinagem de precisão, oferecendo resultados de qualidade para setores como construção civil, indústria e energia.<br><br>
+          Com uma equipa qualificada e tecnologia de ponta, crescemos baseados em três pilares: confiança, inovação e compromisso. O nosso diferencial está na mobilidade – levamos os serviços até ao cliente, garantindo rapidez, eficiência e praticidade.<br><br>
+          Hoje, somos reconhecidos como uma parceira estratégica, sempre pronta para responder a desafios com soluções metálicas confiáveis e duradouras.
+        </p>
+        <h4 class="font-semibold text-lg mt-6">Nossa Missão</h4>
+        <p class="mt-2 text-gray-600">Atender às necessidades dos clientes com excelência e inovação.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow p-6 flex flex-col justify-center text-center">
+        <div class="grid grid-cols-2 gap-6">
+          <div>
+            <h5 class="text-2xl font-bold text-orange-600">15+</h5>
+            <p class="text-gray-600">Serviços Prestados</p>
+          </div>
+          <div>
+            <h5 class="text-2xl font-bold text-orange-600">50+</h5>
+            <p class="text-gray-600">Casos Resolvidos</p>
+          </div>
+          <div>
+            <h5 class="text-2xl font-bold text-orange-600">90%</h5>
+            <p class="text-gray-600">Clientes Satisfeitos</p>
+          </div>
+          <div>
+            <h5 class="text-2xl font-bold text-orange-600">24/7</h5>
+            <p class="text-gray-600">Suporte</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 bg-gray-50">
+    <h3 class="text-3xl font-bold text-center text-orange-600 mb-12">Perguntas Frequentes</h3>
+    <div class="max-w-3xl mx-auto space-y-6">
+      <details class="bg-white p-4 rounded shadow">
+        <summary class="font-semibold cursor-pointer">Quais serviços vocês oferecem?</summary>
+        <p class="mt-2 text-gray-600">Corte e Dobra de Chapas, Soldagem Profissional, Usinagem de Precisão.</p>
+      </details>
+      <details class="bg-white p-4 rounded shadow">
+        <summary class="font-semibold cursor-pointer">Como funciona o orçamento?</summary>
+        <p class="mt-2 text-gray-600">Solicite um orçamento gratuito, adaptado às suas necessidades e prazos.</p>
+      </details>
+      <details class="bg-white p-4 rounded shadow">
+        <summary class="font-semibold cursor-pointer">Onde vocês estão localizados?</summary>
+        <p class="mt-2 text-gray-600">Somos uma equipe móvel – vamos até você com tudo o necessário para executar o seu projeto, em Moçambique.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-20 max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-orange-600 text-center mb-12">Entre em Contato</h3>
+    <div class="grid md:grid-cols-2 gap-12">
+
+      <!-- Coluna de Contatos -->
+      <div class="space-y-6 text-gray-800">
+        <p class="flex items-center"><i class="fas fa-map-marker-alt w-6 text-orange-600"></i> Rua Exemplo, Cidade, Moçambique</p>
+        <p class="flex items-center"><i class="fas fa-phone w-6 text-orange-600"></i> +258 87 673 3320</p>
+        <p class="flex items-center"><i class="fas fa-envelope w-6 text-orange-600"></i> Metalomecanica@gmail.com</p>
+        <p class="flex items-center"><i class="fas fa-clock w-6 text-orange-600"></i> Seg-Sex: 08:00 - 18:00</p>
+        <p class="flex items-center"><i class="fab fa-whatsapp w-6 text-green-500"></i>
+          <a href="https://wa.me/258876733320" target="_blank" class="hover:underline">Chatear no WhatsApp</a>
+        </p>
+      </div>
+
+      <!-- Formulário -->
+      <div class="bg-white rounded-xl p-8 shadow-lg">
+        <?php if($mensagemEnviada): ?>
+          <div class="bg-green-100 text-green-800 p-4 rounded mb-4">Mensagem enviada com sucesso!</div>
+        <?php elseif($erroEnvio): ?>
+          <div class="bg-red-100 text-red-800 p-4 rounded mb-4"><?= $erroEnvio ?></div>
+        <?php endif; ?>
+
+        <form action="" method="POST" class="space-y-4">
+          <input type="text" name="nome" placeholder="Nome" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400">
+          <input type="text" name="telefone" placeholder="Telefone" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400">
+          <input type="email" name="email" placeholder="Email" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400">
+          <select name="servico" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400">
+            <option value="">Usinagem</option>
+            <option value="Consultoria">Solda</option>
+            <option value="Desenvolvimento">Criação de estruturas modernas</option>
+            <option value="Design">Design</option>
+          </select>
+          <textarea name="mensagem" placeholder="Mensagem" required class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400 h-32"></textarea>
+          <button type="submit" class="w-full bg-orange-600 text-white py-2 rounded hover:bg-orange-700 transition">Enviar Mensagem</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 text-center py-6">
+    <p>&copy; 2025 Metal-Mecânica. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
